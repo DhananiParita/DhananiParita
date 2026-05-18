@@ -1,8 +1,6 @@
 Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif) My name is Dhanani Parita
 =======================================================================================================================================
 
-Hi, I’m Dhanani Parita! ✨
-
 I’m currently studying B.Tech in Computer Engineering 📚 and just starting my journey into the exciting world of tech. 🚀 I’m exploring data science, AI, and tools like Python, Power BI, and data analysis. 📊
 
 While I’m a fresher without any professional experience yet, I bring a lot of enthusiasm and a growing skill set in tools like Microsoft Office, Power BI, and Python. I love learning new things and finding creative ways to solve problems, especially if it means creating something impactful with technology. 💻🌍
