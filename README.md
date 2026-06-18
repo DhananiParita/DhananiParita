@@ -1,18 +1,19 @@
-Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif) My name is Dhanani Parita
+Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif) I'M Dhanani Parita
 =======================================================================================================================================
 
-I’m currently studying B.Tech in Computer Engineering 📚 and just starting my journey into the exciting world of tech. 🚀 I’m exploring data science, AI, and tools like Python, Power BI, and data analysis. 📊
+a final-year Computer Engineering student (GTU) building toward a career in data science
+for semiconductor manufacturing.
+Currently deepening my Python, statistics, and ML fundamentals through hands-on projects in yield analysis, defect detection, and process analytics — including wafer defect classification (PyTorch/ResNet-18)
+and a virtual metrology pipeline (Random Forest).
+Certs: Certifications: ISRO Geodata
+Processing, Quantium Data Analytics, Google Cloud Computing Foundations
 
-While I’m a fresher without any professional experience yet, I bring a lot of enthusiasm and a growing skill set in tools like Microsoft Office, Power BI, and Python. I love learning new things and finding creative ways to solve problems, especially if it means creating something impactful with technology. 💻🌍
+Open to internships and collaboration in semiconductor data science.
 
-If you’re into tech, AI, or data science, let’s connect! 🤝 I’d love to share ideas and grow together. 🌱
-
-* 🌍  I'm based in India
+* 🌍  I'm based in  Ahmedabad, India
 * 🖥️  See my portfolio at [MyPortfolio](http://paritaa.vercel.app)
 * ✉️  You can contact me at [dhananiparitaa@gmail.com](mailto:dhananiparitaa@gmail.com)
-* 🧠  I'm currently learning Data science and exploring AI/ML
 * 👥  I'm looking to collaborate on Real world Projects
-
 
 ### Socials
 
