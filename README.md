@@ -2,8 +2,9 @@ Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-912
 =======================================================================================================================================
 
 Final-year Computer Engineering student (GTU) with experience in VLSI Design, AI, Data Science & Analytics through projects and internship. My work focuses on semiconductor technologies, including RTL design, wafer defect detection, virtual metrology, and semiconductor analytics. 
-Certs: Certifications: ISRO Geodata
-Processing, Quantium Data Analytics, Google Cloud Computing Foundations
+Certs: ISRO Geodata Processing, 
+       Quantium Data Analytics,
+       Google Cloud Computing Foundations
 
 Open to internships and collaboration in semiconductor data science.
 
