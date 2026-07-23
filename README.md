@@ -1,10 +1,7 @@
 Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif) I'M Dhanani Parita
 =======================================================================================================================================
 
-a final-year Computer Engineering student (GTU) building toward a career in data science
-for semiconductor manufacturing.
-Currently deepening my Python, statistics, and ML fundamentals through hands-on projects in yield analysis, defect detection, and process analytics — including wafer defect classification (PyTorch/ResNet-18)
-and a virtual metrology pipeline (Random Forest).
+Final-year Computer Engineering student (GTU) with experience in VLSI Design, AI, Data Science & Analytics through projects and internship. My work focuses on semiconductor technologies, including RTL design, wafer defect detection, virtual metrology, and semiconductor analytics. 
 Certs: Certifications: ISRO Geodata
 Processing, Quantium Data Analytics, Google Cloud Computing Foundations
 
