@@ -1,4 +1,4 @@
-Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif) I'M Dhanani Parita
+Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif) I'M Parita Dhanani
 =======================================================================================================================================
 
 Final-year Computer Engineering student (GTU) with experience in VLSI Design, AI, Data Science & Analytics through projects and internship. My work focuses on semiconductor technologies, including RTL design, wafer defect detection, virtual metrology, and semiconductor analytics. 
