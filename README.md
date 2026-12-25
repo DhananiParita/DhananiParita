@@ -2,7 +2,7 @@
 
 💻 **Computer Engineering | Aspiring Design Verification Engineer | Semiconductor & Data Analytics**
 
-I’m a Computer Engineering graduate/student building my skills across **VLSI design, RTL, semiconductor technologies, and data analytics**. I’m especially interested in digital design, chip architecture, wafer defect detection, virtual metrology, and using data to understand semiconductor processes.
+I’m a Computer Engineering student building my skills across **VLSI design, RTL, semiconductor technologies, and data analytics**. I’m especially interested in digital design, chip architecture, wafer defect detection, virtual metrology, and using data to understand semiconductor processes.
 
 - 🌍 Based in Ahmedabad, India
 - 🖥️ Portfolio: [My Portfolio](https://paritaa.vercel.app/)
